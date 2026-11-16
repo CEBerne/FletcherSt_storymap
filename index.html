@@ -619,7 +619,8 @@
                 .setup({
                     step: '.step',
                     offset: 0.5,
-                    progress: true
+                    progress: true,
+                    root: document 
                 })
                 .onStepEnter(async response => {
                     var chapter = config.chapters.find(chap => chap.id === response.element.id);
